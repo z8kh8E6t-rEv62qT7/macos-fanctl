@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# C CLI build outputs
+c/smc
+c/fanctl
+c/*.o
+
+# Swift CLI Makefile outputs
+swift/smc
